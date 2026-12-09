@@ -1,0 +1,107 @@
+1. Overall campaign performance
+These questions tell you whether the campaign performed better than the historical period.
+- What was the total revenue in Campaign 2026?
+- What was the total revenue in Historical 2025?
+- What was the revenue growth percentage?
+- How many orders were generated in each period?
+- How many units were sold?
+- What was the average order value (AOV)?
+- What was the average daily revenue?
+- What was the average daily order count?
+- Did revenue growth come from more orders or higher order value?
+- How much did the average selling price change?
+
+2. POS vs online performance
+- What percentage of total revenue came from POS and online?
+- Which channel generated more orders?
+- Which channel generated more revenue?
+- Which channel had the higher AOV?
+- How did online revenue change compared with 2025?
+- How did POS revenue change compared with 2025?
+- Did customers shift from POS to online or vice versa?
+- Which channel contributed most to campaign growth?
+
+3. POS location performance
+Your POS source mapping allows you to answer:
+- Which store generated the highest revenue?
+- Which store generated the most orders?
+- Which store sold the most units?
+- Which store had the highest AOV?
+- Which store had the highest year-over-year growth?
+- Which stores underperformed compared with 2025?
+- Which store contributed the most to total POS revenue?
+- Which products performed best at each store?
+
+4. Product performance
+- Which products generated the highest revenue?
+- Which products sold the most units?
+- Which products had the highest growth?
+- Which products declined compared with 2025?
+- Which products sold in 2025 but not during the 2026 campaign?
+- Which products were newly introduced or sold for the first time in the campaign?
+- Which products generated revenue but had low sales volume?
+- Which products contributed most to total campaign revenue?
+
+5. Brand performance
+- Which brands generated the highest revenue?
+- Which brands sold the most units?
+- Which brands had the highest growth?
+- Which brands lost revenue compared with 2025?
+- What percentage of campaign revenue came from each brand?
+- Which brands performed better online?
+- Which brands performed better in physical stores?
+
+6. Category performance
+- Which product categories generated the most revenue?
+- Which categories had the highest growth?
+- Which categories had declining sales?
+- Which categories contributed most to total units sold?
+- Which categories performed better online versus POS?
+- Which categories had the highest average selling price?
+
+7. Customer behavior
+- How many unique customers purchased during each campaign?
+- How many were new versus returning customers?
+- How many customers purchased more than once?
+- What percentage of customers returned to purchase again?
+- What was the average revenue per customer?
+- Which customers contributed the highest revenue?
+- How many customers purchased through both online and POS?
+- Did customer acquisition increase compared with 2025?
+Important: To calculate genuinely new customers and repeat purchasing, you need customer order history outside the campaign dates. The two campaign-period datasets alone cannot establish whether a customer was new to Jeevee.
+
+8. Province-wise performance
+- Which provinces generated the highest revenue?
+- Which provinces had the most orders?
+- Which provinces had the most customers?
+- Which provinces showed the highest growth?
+- Which provinces performed better online?
+- Which provinces had the highest AOV?
+
+9. Discounts and promotions
+- How much discount was given during each campaign?
+- What percentage of sales involved discounted products?
+- Which brands received the highest discounts?
+- Which products had the highest discount percentages?
+- How much revenue came from coupon-based orders?
+- Which promotional products generated the most sales?
+- Did discounted products sell more units?
+- Did higher discounts translate into higher revenue?
+
+10. Refund and return analysis
+- How many POS refund lines were recorded?
+- What was the total refund value?
+- Which products had the highest refund quantities?
+- Which stores had the most refunds?
+- What was the refund rate?
+- Which products had unusually high refund activity?
+For online, the current negative-quantity flag is not a complete refund measure. You will need credit-note and reversal reconciliation to calculate online refunds accurately.
+
+11. Daily campaign trends
+- Which day generated the highest revenue?
+- Which day generated the most orders?
+- How did revenue change throughout the campaign?
+- Which days had the strongest sales growth compared with the equivalent historical campaign day?
+- Did weekends perform better than weekdays?
+- Was there a noticeable sales spike on specific campaign days?
+- How did POS and online sales trends differ day by day?
